@@ -1,0 +1,6 @@
+{
+  "name": "生日祝福定制",
+  "description": "一个支持麦克风吹气吹灭蜡烛、生日音乐播放、AI生成祝福语的生日祝福定制网页",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
